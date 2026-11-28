@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0e1c">
+<title>Delete your XingTu account — XINGTU</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0; padding: 40px 22px 64px; background: #0a0e1c; color: #e8e5df;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 26px; letter-spacing: .5px; margin: 0 0 6px; color: #f3e3bb; }
+  h2 { font-size: 13px; letter-spacing: 1.6px; text-transform: uppercase; color: #e9c46a; margin: 34px 0 10px; }
+  p, li { color: rgba(232, 229, 223, .82); }
+  .meta { font-size: 13px; color: rgba(233, 196, 106, .6); margin-bottom: 22px; }
+  .steps { counter-reset: step; list-style: none; padding: 0; }
+  .steps li {
+    counter-increment: step; position: relative; padding: 4px 0 14px 40px;
+  }
+  .steps li::before {
+    content: counter(step); position: absolute; left: 0; top: 2px;
+    width: 26px; height: 26px; border-radius: 50%;
+    background: rgba(233, 196, 106, .15); color: #f3e3bb;
+    text-align: center; line-height: 26px; font-size: 13px; font-weight: 600;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0 16px; font-size: 14px; }
+  th, td { text-align: left; padding: 8px; border-bottom: 1px solid rgba(232, 229, 223, .12); vertical-align: top; }
+  th { color: #f3e3bb; font-weight: 600; font-size: 12.5px; }
+  a { color: #e9c46a; }
+  .nav { margin: 0 0 26px; font-size: 13px; }
+  .nav a { margin-right: 14px; }
+  .note {
+    border: 1px solid rgba(233, 196, 106, .35); border-radius: 10px;
+    padding: 12px 14px; font-size: 13.5px; color: #f3e3bb;
+    background: rgba(233, 196, 106, .07); margin: 0 0 24px;
+  }
+  footer { margin-top: 44px; font-size: 12px; color: rgba(232, 229, 223, .45); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Delete your XingTu account</h1>
+  <div class="meta">XINGTU (com.xingtu.xingtu_nextgen) · developer: as listed on Google Play · last updated 23 November 2026</div>
+  <div class="nav">
+    <a href="./privacy.html">Privacy</a><a href="./terms.html">Terms</a><a href="./refunds.html">Refunds</a><a href="./delete-account.html">Delete account</a>
+  </div>
+
+  <div class="note">
+    <strong>You can delete your account and its data from inside the app.</strong>
+    If you cannot sign in, email
+    <a href="mailto:support@xingtu.app?subject=Delete%20my%20XingTu%20account">support@xingtu.app</a>
+    with the subject “Delete my XingTu account” and we will delete it for you after
+    verifying the address.
+  </div>
+
+  <h2>In the app</h2>
+  <ol class="steps">
+    <li>Open XingTu and sign in to the account you want to delete.</li>
+    <li>Go to <strong>Settings</strong> (the gear, bottom right) → <strong>Account</strong>.</li>
+    <li>Tap <strong>Delete account</strong>.</li>
+    <li>Confirm: enter your password when asked. The app deletes the account on the
+      server, then wipes the birth data, charts, family circle and settings stored on
+      this device, and signs you out.</li>
+  </ol>
+  <p>
+    The app does not offer partial deletion or a “deactivate” state: the account is
+    either live or gone. You can create a new account with the same address later;
+    it starts empty.
+  </p>
+
+  <h2>If you cannot sign in</h2>
+  <p>
+    Email <a href="mailto:support@xingtu.app?subject=Delete%20my%20XingTu%20account">support@xingtu.app</a>
+    from the address on the account (or tell us the address and something that proves
+    it). We verify, delete within 30 days and confirm by reply. If you no longer have
+    access to the mailbox, tell us that in the message — we will ask enough to
+    establish it is your account without collecting more than needed.
+  </p>
+
+  <h2>What is deleted</h2>
+  <table>
+    <tr><th>Data</th><th>What happens</th></tr>
+    <tr><td>Account row</td><td>Deleted: email address, display name, password hash, verification status, sign-in times</td></tr>
+    <tr><td>Devices linked to the account</td><td>Deleted, including the random device id, time zone, language and support code</td></tr>
+    <tr><td>Usage analytics for those devices</td><td>Deleted (events and ingest records)</td></tr>
+    <tr><td>Entitlements and inbox notifications</td><td>Deleted</td></tr>
+    <tr><td>Subscription state</td><td>Deleted from our database</td></tr>
+    <tr><td>Data on your phone</td><td>Wiped by the app: birth date, hour, time zone, family circle, saved charts, preferences, session token</td></tr>
+  </table>
+
+  <h2>What is kept, and why</h2>
+  <ul>
+    <li><strong>A detached purchase ledger.</strong> The amount, currency, date and
+      product of a completed purchase are kept without your account id, device id or
+      payment-processor customer id, because tax and accounting law requires the
+      record. It can no longer be traced to you by us.</li>
+    <li><strong>Server logs</strong> that already contain an IP address expire on their
+      own within 30 days.</li>
+    <li><strong>Records held by the payment processor</strong> (Stripe, or Google Play)
+      are that company's records, kept by them as merchant of record under their own
+      policy.</li>
+  </ul>
+  <p>
+    Nothing else is retained, and we do not keep a “deleted accounts” list with
+    addresses in it.
+  </p>
+
+  <h2>Before you delete</h2>
+  <ul>
+    <li><strong>Cancel an active subscription first.</strong> Deleting the account does
+      not cancel a subscription bought in Google Play (or with our payment processor);
+      if you do not cancel it, the store keeps billing you. Play Store
+      → Payments &amp; subscriptions → Subscriptions → XingTu → Cancel.</li>
+    <li>A refund is separate from deletion — see the
+      <a href="./refunds.html">refund policy</a>.</li>
+    <li>Deletion is permanent. Export or screenshot anything you want to keep; the app
+      has no restore after deletion.</li>
+  </ul>
+
+  <h2>Timing</h2>
+  <p>
+    In-app deletion happens immediately: the server transaction commits before the app
+    wipes the device, so a failure leaves the account intact and tells you why.
+    Email requests are actioned within 30 days, usually much sooner. Backups that
+    contain deleted rows roll off within 30 days.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    <a href="mailto:support@xingtu.app">support@xingtu.app</a> · privacy questions are
+    answered by the same address. See also the
+    <a href="./privacy.html">privacy notice</a>.
+  </p>
+
+  <footer>
+    <a href="./privacy.html">Privacy notice</a> ·
+    <a href="./terms.html">Terms of use</a> ·
+    <a href="./refunds.html">Refunds</a> · 元 XingTu
+  </footer>
+</main>
+</body>
+</html>

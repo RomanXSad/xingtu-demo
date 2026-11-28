@@ -1,0 +1,48 @@
+# Cloudflare Pages headers.
+#
+# The engine is content-addressed by Flutter's engine revision, so it can be cached
+# forever; everything that decides *which* bundle runs must not be cached at all. A stale
+# index.html pointing at a deleted main.dart.js is indistinguishable from a broken build
+# when seen from the outside, and a wrong MIME on the engine is indistinguishable from a
+# corrupt engine — the app simply never paints.
+#
+# Rules are matched by pattern, and a later rule overrides an earlier one for the same
+# header, so the wasm rule is written as `*.wasm` rather than `/canvaskit/*`: typing the
+# whole directory as WebAssembly would hand canvaskit.js to the browser as a wasm file.
+
+/canvaskit/*.wasm
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: application/wasm
+
+/canvaskit/*.js
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: application/javascript
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/main.dart.js
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: application/javascript
+
+/index.html
+  Cache-Control: no-store, must-revalidate
+
+/version.json
+  Cache-Control: no-store, must-revalidate
+
+/flutter_bootstrap.js
+  Cache-Control: no-store, must-revalidate
+
+/flutter_service_worker.js
+  Cache-Control: no-store, must-revalidate
+
+/bootstrap.js
+  Cache-Control: no-store, must-revalidate
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

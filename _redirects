@@ -1,0 +1,6 @@
+# Cloudflare Pages routing.
+#
+# Flutter Web is a single page with its own router; any deep link has to fall back to
+# index.html instead of 404. Static files win over this rule, because Pages checks the
+# filesystem first.
+/*  /index.html  200

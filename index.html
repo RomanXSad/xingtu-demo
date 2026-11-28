@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="/xingtu-demo/">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="XINGTU reads your BaZi chart — four pillars, element balance, and how you match the people around you.">
+  <meta name="theme-color" content="#0a0e1c">
+  <meta name="color-scheme" content="dark">
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="XINGTU">
+  <meta name="application-name" content="XINGTU">
+
+  <title>XINGTU — BaZi chart &amp; compatibility</title>
+
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="boot.css">
+</head>
+<body>
+  <!-- On screen before the bundle: ~3 MB of dart2js plus CanvasKit has to
+       arrive first. boot.js removes this on the first painted frame. -->
+  <div id="boot" role="status" aria-live="polite">
+    <div class="boot-mark"><span>元</span></div>
+    <div class="boot-name">XingTu</div>
+    <div class="boot-caption">Reading the sky</div>
+    <div class="boot-bar"><i></i></div>
+  </div>
+
+  <script src="boot.js"></script>
+  <script src="flutter_bootstrap.js" async></script>
+  <script>
+    // Kill any service worker left over from an earlier deploy.
+    //
+    // Builds ship with --pwa-strategy=none, but a browser that visited an older
+    // build keeps its worker registered, and that worker serves the previous
+    // bundle forever — which looks exactly like "the header and settings are
+    // broken, everything is grey", because the stale bundle asks for assets the
+    // current build no longer has. Unregistering on load is the only reliable way
+    // out: the page reloads once, then never again.
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function (regs) {
+        regs.forEach(function (reg) { reg.unregister(); });
+        if (window.caches) {
+          caches.keys().then(function (keys) {
+            keys.forEach(function (key) { caches.delete(key); });
+          });
+        }
+      });
+    }
+  </script>
+</body>
+</html>
