@@ -35094,11 +35094,11 @@ if(n.b!==200){s=1
 break}j=n
 m=B.Y.ft(0,A.i7(A.i6(j.e)).e2(0,j.w),null)
 l=t.f.b(m)?A.cr(J.am(m,"commit")):null
-if(l==null||l==="af51caa"){s=1
+if(l==null||l==="a42352f"){s=1
 break}if(A.bpu("xingtu.update.checked")==="true"){$.aex.$1("[update] still "+l+" after a reload \u2014 not reloading again")
 s=1
 break}A.bpv("xingtu.update.checked","true")
-$.aex.$1("[update] running af51caa, origin has "+l+" \u2014 reloading")
+$.aex.$1("[update] running a42352f, origin has "+l+" \u2014 reloading")
 s=8
 return A.u(A.aZ6(),$async$Pm)
 case 8:p=2
@@ -114263,7 +114263,7 @@ r=n.gj7()
 r.a2H()
 q=A.x(t.N,t.X)
 q.m(0,"design",n.a.c.a8u(B.No).b)
-q.m(0,"build","af51caa")
+q.m(0,"build","a42352f")
 q.m(0,"app_version","1.0.0")
 p=A.bei("1.0.0")
 o=p.b

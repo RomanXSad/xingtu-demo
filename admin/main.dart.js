@@ -31483,7 +31483,7 @@ s=r+1}r=B.c.j4(a,b)
 while(r!==-1){q=r===0?0:B.c.DQ(a,"\n",r-1)+1
 if(c===r-q)return q
 r=B.c.kE(a,b,r+1)}return null},
-dd(){return"http://localhost:3001"}},B={}
+dd(){return"https://ce57c192-a9db-4f93-ac16-7d195c95f082.asfotos.pt/admin"}},B={}
 var w=[A,J,B]
 var $={}
 A.MP.prototype={
