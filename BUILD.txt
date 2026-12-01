@@ -1,1 +1,1 @@
-xingtu demo — source commit a42352f, built 2026-11-29T15:00:46Z
+xingtu demo — source commit 7ac5771, built 2026-12-01T10:10:35Z
